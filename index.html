@@ -17,58 +17,60 @@
     <title>ChatApp</title>
   </head>
   <body>
-    <div class="wrapper">
-      <section class="form signup">
-        <header>ChatFamily</header>
-        <form action="#">
-          <div class="error-txt">Ceci est un message d'erreur !</div>
-          <div class="name-details">
-            <!-- Prénom -->
+    <main>
+      <div class="wrapper">
+        <section class="form signup">
+          <header>ChatFamily</header>
+          <form action="#">
+            <div class="error-txt">Ceci est un message d'erreur !</div>
+            <div class="name-details">
+              <!-- Prénom -->
+              <div class="field input">
+                <input
+                  type="text"
+                  placeholder="Votre prénom"
+                  title="First Name"
+                />
+              </div>
+              <!-- Nom -->
+              <div class="field input">
+                <input type="text" placeholder="Votre Nom" title="First Name" />
+              </div>
+            </div>
+            <!-- Email -->
             <div class="field input">
               <input
                 type="text"
-                placeholder="Votre prénom"
+                placeholder="Entrez votre e-mail"
                 title="First Name"
               />
             </div>
-            <!-- Nom -->
+            <!-- Mot de passe -->
             <div class="field input">
-              <input type="text" placeholder="Votre Nom" title="First Name" />
+              <input
+                type="text"
+                placeholder="Entrez un mot de passe"
+                title="First Name"
+              />
             </div>
-          </div>
-          <!-- Email -->
-          <div class="field input">
-            <input
-              type="text"
-              placeholder="Entrez votre e-mail"
-              title="First Name"
-            />
-          </div>
-          <!-- Mot de passe -->
-          <div class="field input">
-            <input
-              type="text"
-              placeholder="Entrez un mot de passe"
-              title="First Name"
-            />
-          </div>
-          <!-- Sélectionner une photo de profil -->
-          <div class="field image">
-            <label>Choisissez votre photo de profil</label>
-            <input
-              type="file"
-              title="Photo de profil"
-              placeholder="Sélectionnez une image"
-            />
-          </div>
-          <div class="field button">
-            <div class="btn-inscription">
-              <input type="submit" value="s'inscrire" />
+            <!-- Sélectionner une photo de profil -->
+            <div class="field image">
+              <label>Choisissez votre photo de profil</label>
+              <input
+                type="file"
+                title="Photo de profil"
+                placeholder="Sélectionnez une image"
+              />
             </div>
-          </div>
-        </form>
-        <div class="link">Déjà inscrit ? <a href="#">Se connecter</a></div>
-      </section>
-    </div>
+            <div class="field button">
+              <div class="btn-inscription">
+                <input type="submit" value="s'inscrire" />
+              </div>
+            </div>
+          </form>
+          <div class="link">Déjà inscrit ? <a href="#">Se connecter</a></div>
+        </section>
+      </div>
+    </main>
   </body>
 </html>
