@@ -1,0 +1,389 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=DynaPuff:wght@400..700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  font-family: "Poppins", sans-serif;
+}
+
+/*------------------------ Corps de page ------------------------*/
+body {
+  background: radial-gradient(
+      100% 100% at var(--4-x-position) var(--4-y-position),
+      #3cc2dd 0%,
+      transparent
+    ),
+    radial-gradient(
+      100% 100% at var(--5-x-position) var(--5-y-position),
+      #00faa7 0%,
+      transparent
+    ),
+    #1b253b;
+  animation-name: main;
+  animation-iteration-count: infinite;
+  animation-duration: 4s;
+  transition-timing-function: ease-in;
+}
+
+main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100svh;
+  padding: 2%;
+}
+
+/*------------------------ Container utilisateur ------------------------*/
+.container {
+  -webkit-animation: fade-in 1.2s 0.5s cubic-bezier(0.39, 0.575, 0.565, 1) both;
+  animation: fade-in 1.2s 0.5s cubic-bezier(0.39, 0.575, 0.565, 1) both;
+}
+
+@-webkit-keyframes fade-in {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+@keyframes fade-in {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+/*------------------------ Section nav profil ------------------------*/
+.nav-user {
+  position: fixed;
+  top: 3%;
+  left: 2%;
+}
+
+.nav-user header {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px;
+  min-width: 400px;
+  width: auto;
+  border-radius: 2.5rem;
+  gap: 20px;
+  background-color: white;
+  -webkit-backdrop-filter: blur(5px);
+  backdrop-filter: blur(5px);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.nav-user header .content {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.nav-user header .content .border-img {
+  width: 60px;
+  height: 60px;
+  padding: 2px;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.3);
+  -webkit-backdrop-filter: blur(5px);
+  backdrop-filter: blur(5px);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.border-img img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.nav-user header .content .details span {
+  font-size: 1.2rem;
+}
+
+.nav-user header .content .details p {
+  font-size: 0.8rem;
+}
+
+header .parametre {
+  padding-right: 15px;
+}
+
+header .parametre .logout {
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  color: rgb(117, 117, 117);
+  animation: rotate 40s linear infinite;
+  cursor: pointer;
+}
+
+@keyframes rotate {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/*------------------------ Section list des conversations ------------------------*/
+
+/*------------------------ Section nav footer ------------------------*/
+
+.nav-footer {
+  position: fixed;
+  left: 2%;
+  bottom: 4%;
+}
+
+.nav-footer .search {
+  display: flex;
+  gap: 10px;
+}
+
+.search .search-box {
+  width: 300px;
+  height: 40px;
+  border-radius: 5rem;
+  background-color: white;
+  -webkit-backdrop-filter: blur(5px);
+  backdrop-filter: blur(5px);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.search .search-box .btn-loop {
+  width: 50px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  background-color: transparent;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  transition: all 0.5s;
+}
+
+.search .search-box .btn-loop:hover {
+  transform: scale(1.05);
+}
+
+.search-box input {
+  width: 100%;
+  height: 40px;
+  background-color: transparent;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+}
+
+.search .search-box input::placeholder {
+  color: rgb(126, 126, 126);
+  font-weight: 400;
+}
+
+.search-box .micro {
+  padding: 10px;
+  font-size: 1.2rem;
+  color: rgb(126, 126, 126);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.search-box .micro:hover {
+  color: black;
+}
+
+.search .nav-plus {
+  width: 40px;
+  height: 40px;
+  border-radius: 5rem;
+  background-color: white;
+  -webkit-backdrop-filter: blur(5px);
+  backdrop-filter: blur(5px);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  border: none;
+  cursor: pointer;
+  transition: all 0.5s;
+}
+
+.search .nav-plus:hover {
+  width: 45px;
+}
+
+img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/*------------------------ RESPONSIVE ( Iphone SE ) ---------------------*/
+@media (max-width: 678px) {
+  main {
+    width: 100%;
+    height: auto;
+    padding: 2%;
+  }
+
+  /*------------------------ Section nav profil ------------------------*/
+  .nav-user {
+    position: fixed;
+    top: 0%;
+    left: 0%;
+    width: 100%;
+  }
+
+  .nav-user header {
+    padding: 10px;
+    min-width: 100%;
+    width: 100%;
+    background-color: transparent;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+    box-shadow: none;
+    border: none;
+  }
+
+  .nav-user header .content {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: white;
+    -webkit-backdrop-filter: blur(5px);
+    backdrop-filter: blur(5px);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    padding: 5px;
+    border-radius: 5rem;
+  }
+
+  .nav-user header .content .details {
+    padding-right: 15px;
+  }
+
+  header .parametre .logout {
+    position: fixed;
+    top: 1%;
+    right: 2%;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: white;
+    -webkit-backdrop-filter: blur(5px);
+    backdrop-filter: blur(5px);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+  }
+
+  /*------------------------ Section nav footer ------------------------*/
+  .nav-footer {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+  }
+
+  .nav-footer .search {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 2%;
+  }
+
+  .search .search-box {
+    width: 90%;
+    height: 40px;
+    border-radius: 5rem;
+    background-color: white;
+    -webkit-backdrop-filter: blur(5px);
+    backdrop-filter: blur(5px);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    position: relative;
+    display: flex;
+    align-items: center;
+  }
+
+  .search .search-box .btn-loop {
+    width: 50px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+    background-color: transparent;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+    transition: all 0.5s;
+  }
+
+  .search .search-box .btn-loop:hover {
+    transform: scale(1.05);
+  }
+
+  .search-box input {
+    width: 100%;
+    height: 40px;
+    padding-right: 5px;
+    background-color: transparent;
+    border: none;
+    outline: none;
+    font-size: 1rem;
+  }
+
+  .search .search-box input::placeholder {
+    color: rgb(126, 126, 126);
+    font-weight: 400;
+  }
+
+  .search-box .micro {
+    padding: 10px;
+    font-size: 1.2rem;
+    color: rgb(126, 126, 126);
+    cursor: pointer;
+    transition: 0.3s;
+  }
+
+  .search-box .micro:hover {
+    color: black;
+  }
+
+  .search .nav-plus:hover {
+    width: none;
+  }
+
+  img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+}

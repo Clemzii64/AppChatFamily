@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/users.css" />
     <link rel="stylesheet" href="/gradientColors.css" />
     <link
       href="https://cdn.boxicons.com/fonts/brands/boxicons-brands.min.css"
@@ -14,12 +14,15 @@
       href="https://cdn.boxicons.com/fonts/basic/boxicons.min.css"
       rel="stylesheet"
     />
-    <title>Profil</title>
+    <title>Utilisateur</title>
   </head>
+  <!-------------------- Corps de page -------------------->
   <body>
-    <main class="main2">
-      <div class="wrapper2">
-        <section class="users">
+    <main>
+      <!-------------------- Container utilisateur -------------------->
+      <container class="container">
+        <!-------------------- Section nav profil -------------------->
+        <section class="nav-user">
           <header>
             <div class="content">
               <div class="border-img">
@@ -33,20 +36,17 @@
                 <p>En ligne</p>
               </div>
             </div>
-            <a href="#" class="logout" title="Paramètres"
-              ><i class="bxr bx-gear"></i> <span class="sr-only"></span
-            ></a>
-          </header>
-
-          <div class="search">
-            <div class="search-box">
-              <input type="text" placeholder="Rechercher..." />
-              <button title="Rechercher">
-                <i class="bxr bx-search-big"></i>
-              </button>
+            <div class="parametre">
+              <a href="#" class="logout" title="Paramètres"
+                ><i class="bxr bx-gear"></i> <span class="sr-only"></span
+              ></a>
             </div>
-          </div>
+          </header>
+        </section>
 
+        <!-------------------- Section list des conversations -------------------->
+        <section class="list-users">
+          <!-------------------- Box list de conversation -------------------->
           <div class="users-list">
             <!-- user 1 -->
             <a href="#">
@@ -162,7 +162,24 @@
             </a>
           </div>
         </section>
-      </div>
+
+        <!-------------------- Section nav footer -------------------->
+        <section class="nav-footer">
+          <div class="search">
+            <div class="search-box">
+              <button class="btn-loop" title="Rechercher">
+                <i class="bxr bx-search-big"></i>
+              </button>
+              <input type="text" placeholder="Recherche..." />
+              <i class="bxr bx-microphone micro"></i>
+            </div>
+
+            <button class="nav-plus" title="Rechercher">
+              <i class="bxr bx-plus"></i>
+            </button>
+          </div>
+        </section>
+      </container>
     </main>
   </body>
 </html>
