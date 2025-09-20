@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/login.css" />
     <link rel="stylesheet" href="/gradientColors.css" />
     <link
       href="https://cdn.boxicons.com/fonts/brands/boxicons-brands.min.css"
@@ -16,11 +16,19 @@
     />
     <title>Connexion</title>
   </head>
+  <!-------------------- Corps de page -------------------->
   <body>
-    <main class="main1">
-      <div class="wrapper">
+    <main>
+      <!-------------------- Container Inscription -------------------->
+      <container class="container">
+        <!-------------------- Formulaire de connexion -------------------->
         <section class="form login">
-          <header>ChatFamily</header>
+          <!-------------------- Box Titre -------------------->
+          <header>
+            <h1>ChatFamily</h1>
+          </header>
+
+          <!-------------------- Box formulaire -------------------->
           <form action="#">
             <div class="error-txt">Ceci est un message d'erreur !</div>
 
@@ -28,7 +36,7 @@
             <div class="field input">
               <input
                 type="text"
-                placeholder="Entrez votre e-mail"
+                placeholder="Entrez votre E-mail"
                 title="First Name"
               />
             </div>
@@ -40,19 +48,23 @@
                 title="First Name"
               />
               <i class="bxr bx-eye"></i>
+              <label for=""><a href="#">Mot de passe oublié ?</a></label>
             </div>
 
+            <!-- Bouton connexion -->
             <div class="field button">
               <div class="btn-inscription">
                 <input type="submit" value="Connexion" />
               </div>
             </div>
           </form>
+
+          <!-------------------- Box lien -------------------->
           <div class="link">
             Pas encore inscrit ? <a href="/users.html">Inscrivez-vous</a>
           </div>
         </section>
-      </div>
+      </container>
     </main>
   </body>
 </html>

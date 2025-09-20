@@ -121,6 +121,7 @@ main {
 
 .form form .field {
   display: flex;
+  position: relative;
   flex-direction: column;
   margin-bottom: 20px;
 }
@@ -133,6 +134,17 @@ main {
 
 .form form .field input {
   outline: none;
+}
+
+.form form .field i {
+  position: absolute;
+  top: 0;
+  right: 15px;
+  color: white;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
 }
 
 .form form .input input {
