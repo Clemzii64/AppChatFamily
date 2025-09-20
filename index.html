@@ -16,11 +16,23 @@
     />
     <title>Inscription</title>
   </head>
+
+  <!-------------------- Corps de page -------------------->
   <body>
-    <main class="main1">
-      <div class="wrapper">
+    <main>
+      <!-------------------- Container Inscription -------------------->
+      <container class="container">
+        <!-------------------- Formulaire d'inscription -------------------->
         <section class="form signup">
-          <header>ChatFamily</header>
+          <!-------------------- Box Titre -------------------->
+          <header>
+            <h1>ChatFamily</h1>
+            <h3>
+              Incrivez-vous pour partager au quotidien vos nouvelles, vos photos
+              et vos moments forts en toute simplicité.
+            </h3>
+          </header>
+          <!-------------------- Box formulaire -------------------->
           <form action="#">
             <div class="error-txt">Ceci est un message d'erreur !</div>
             <div class="name-details">
@@ -57,23 +69,35 @@
             <!-- Sélectionner une photo de profil -->
             <div class="field image">
               <label>Choisissez votre photo de profil</label>
-              <input
-                type="file"
-                title="Photo de profil"
-                placeholder="Sélectionnez une image"
-              />
+              <input type="file" title="Photo de profil" />
             </div>
+            <!-- Bouton inscription -->
             <div class="field button">
               <div class="btn-inscription">
                 <input type="submit" value="s'inscrire" />
               </div>
             </div>
           </form>
+
+          <!-------------------- Box info -------------------->
+          <div class="info-inscript">
+            <p>
+              En vous inscrivant, vous acceptez nos
+              <a href="#">Conditions générales.</a>
+              Découvrez comment nous recueillons, utilisons et partageons vos
+              données en lisant notre
+              <a href="#">Politique de confidentialité</a> et comment nous
+              utilisons les cookies et autres technologies similaires en
+              consultant notre
+              <a href="#">Politique d'utilisation des cookies.</a>
+            </p>
+          </div>
+          <!-------------------- Box lien -------------------->
           <div class="link">
             Déjà inscrit ? <a href="/login.html">Se connecter</a>
           </div>
         </section>
-      </div>
+      </container>
     </main>
   </body>
 </html>
