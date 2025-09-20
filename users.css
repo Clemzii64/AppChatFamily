@@ -303,8 +303,9 @@ img {
   /*------------------------ Section nav footer ------------------------*/
   .nav-footer {
     position: fixed;
-    left: 0;
-    bottom: 0;
+    left: 0%;
+
+    bottom: 1%;
     width: 100%;
   }
 
