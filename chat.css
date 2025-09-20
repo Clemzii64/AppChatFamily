@@ -1,0 +1,472 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=DynaPuff:wght@400..700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  font-family: "Poppins", sans-serif;
+}
+
+/*------------------------ Corps de page ------------------------*/
+body {
+  background: radial-gradient(
+      100% 100% at var(--4-x-position) var(--4-y-position),
+      #3cc2dd 0%,
+      transparent
+    ),
+    radial-gradient(
+      100% 100% at var(--5-x-position) var(--5-y-position),
+      #00faa7 0%,
+      transparent
+    ),
+    #1b253b;
+  animation-name: main;
+  animation-iteration-count: infinite;
+  animation-duration: 10s;
+  transition-timing-function: ease-in;
+}
+
+main {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: 100svh;
+  padding: 2%;
+}
+
+/*------------------------ Container utilisateur ------------------------*/
+.container {
+  width: 100%;
+  -webkit-animation: fade-in 1.2s 0.5s cubic-bezier(0.39, 0.575, 0.565, 1) both;
+  animation: fade-in 1.2s 0.5s cubic-bezier(0.39, 0.575, 0.565, 1) both;
+}
+
+@-webkit-keyframes fade-in {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+@keyframes fade-in {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+/*------------------------ Section nav profil ------------------------*/
+.nav-user {
+  position: fixed;
+  top: 3%;
+  left: 2%;
+  z-index: 1;
+}
+
+.nav-user header {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  min-width: 400px;
+  width: auto;
+  gap: 20px;
+}
+
+.nav-user header .btn-nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+header .retour {
+  padding-left: 15px;
+}
+
+header .retour .back-icon {
+  width: 40px;
+  height: 40px;
+  padding-right: 4px;
+  background-color: white;
+  border-radius: 5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  color: black;
+  transition: all 0.5s;
+  cursor: pointer;
+}
+
+header .retour .back-icon:hover {
+  width: 45px;
+}
+
+header .visio .face-visio {
+  width: 45px;
+  height: 40px;
+  background-color: white;
+  border-radius: 5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  color: black;
+  transition: all 0.5s;
+  cursor: pointer;
+}
+
+header .visio .face-visio:hover {
+  width: 50px;
+  color: rgb(0, 132, 255);
+}
+
+.nav-user header .content {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 5px;
+  border-radius: 2.5rem;
+  background-color: white;
+  -webkit-backdrop-filter: blur(5px);
+  backdrop-filter: blur(5px);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.nav-user header .content .border-img {
+  width: 60px;
+  height: 60px;
+  padding: 2px;
+  border-radius: 50%;
+  background: #00ff40;
+  -webkit-backdrop-filter: blur(5px);
+  backdrop-filter: blur(5px);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Nous utiliserons ce nom de classe offline en PHP pour afficher l'état hors ligne */
+.nav-user header .content .border-img.offline {
+  background: #ccc;
+}
+
+.border-img img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.nav-user header .content .details {
+  padding-left: 10px;
+}
+
+.nav-user header .content .details span {
+  font-size: 1.2rem;
+  text-align: end;
+}
+
+.nav-user header .content .details p {
+  font-size: 0.8rem;
+  text-align: end;
+}
+
+/*------------------------ Section chat des conversations ------------------------*/
+.chat-box {
+  background-color: rgba(0, 0, 0, 0.1);
+  -webkit-backdrop-filter: blur(5px);
+  backdrop-filter: blur(5px);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 3rem;
+  padding: 20px 20px 20px 20px;
+  margin-top: 30px;
+  width: 400px;
+  height: 700px;
+  overflow-y: auto;
+}
+
+.chat-box::-webkit-scrollbar {
+  width: 0;
+}
+
+/* Box chat de conversation */
+.chat-box .chat {
+  margin: 15px 0;
+}
+
+.chat-box .chat p {
+  word-wrap: break-word;
+  padding: 8px 16px;
+}
+
+/* user outgoing */
+.chat-box .outgoing {
+  display: flex;
+}
+
+.chat-box .outgoing .details {
+  margin-left: auto;
+  max-width: calc(100% - 130px);
+}
+
+.chat-box .outgoing .details p {
+  background-color: rgb(0, 132, 255);
+  -webkit-backdrop-filter: blur(5px);
+  backdrop-filter: blur(5px);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+  color: white;
+  border-radius: 18px 18px 0 18px;
+  font-size: 1rem;
+}
+
+/* user incoming */
+
+.chat-box .incoming {
+  display: flex;
+  align-items: flex-end;
+}
+
+.chat-box .incoming img {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.chat-box .incoming .details {
+  margin-left: 10px;
+  margin-right: auto;
+  max-width: calc(100% - 130px);
+}
+
+.chat-box .incoming .details p {
+  background-color: transparent;
+  -webkit-backdrop-filter: blur(5px);
+  backdrop-filter: blur(5px);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: white;
+  border-radius: 18px 18px 18px 0;
+  font-size: 1rem;
+}
+
+/*------------------------ Section nav footer ------------------------*/
+.nav-footer {
+  position: fixed;
+  left: 2%;
+  bottom: 4%;
+  width: 400px;
+  z-index: 1;
+}
+
+.nav-footer .search {
+  display: flex;
+  gap: 10px;
+}
+
+.search .search-box {
+  width: 90%;
+  height: 40px;
+  border-radius: 5rem;
+  background-color: white;
+  -webkit-backdrop-filter: blur(5px);
+  backdrop-filter: blur(5px);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.search .search-box .btn-envoie {
+  width: 60px;
+  height: 36px;
+  margin-right: 1.9px;
+  border-radius: 5rem;
+  color: rgb(255, 255, 255);
+  background-color: rgb(0, 132, 255);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  border: none;
+  cursor: pointer;
+  transition: all 0.5s;
+}
+
+.search .search-box .btn-envoie:hover {
+  width: 65px;
+}
+
+.search-box input {
+  width: 100%;
+  height: 40px;
+  background-color: transparent;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+}
+
+.search .search-box input::placeholder {
+  color: rgb(126, 126, 126);
+  font-weight: 400;
+}
+
+.search-box .micro {
+  padding: 10px;
+  font-size: 1.2rem;
+  color: rgb(126, 126, 126);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.search-box .micro:hover {
+  color: rgb(0, 132, 255);
+}
+
+.search .nav-plus {
+  width: 40px;
+  height: 40px;
+  border-radius: 5rem;
+  background-color: white;
+  -webkit-backdrop-filter: blur(5px);
+  backdrop-filter: blur(5px);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  border: none;
+  cursor: pointer;
+  transition: all 0.5s;
+  color: black;
+}
+
+.search .nav-plus:hover {
+  width: 45px;
+}
+
+/*------------------------ RESPONSIVE ( Iphone SE ) ---------------------*/
+@media (max-width: 678px) {
+  main {
+    width: 100%;
+    height: auto;
+    padding: 0%;
+  }
+
+  /*------------------------ Section nav profil ------------------------*/
+  .nav-user {
+    position: fixed;
+    top: 0%;
+    left: 0%;
+    width: 100%;
+  }
+
+  .nav-user header {
+    padding: 10px;
+    min-width: 100%;
+    width: 100%;
+  }
+
+  /*------------------------ Section chat des conversations ------------------------*/
+  .chat-box {
+    background-color: rgba(0, 0, 0, 0.1);
+    -webkit-backdrop-filter: blur(5px);
+    backdrop-filter: blur(5px);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 0;
+    padding: 100px 10px 60px 10px;
+    margin-top: 0;
+    width: 100%;
+    height: auto;
+    overflow-y: auto;
+  }
+
+  .chat-box::-webkit-scrollbar {
+    width: 0;
+  }
+
+  /* Box chat de conversation */
+  .chat-box .chat {
+    margin: 15px 0;
+  }
+
+  .chat-box .chat p {
+    word-wrap: break-word;
+    padding: 8px 16px;
+  }
+
+  /* user outgoing */
+  .chat-box .outgoing {
+    display: flex;
+  }
+
+  .chat-box .outgoing .details {
+    margin-left: auto;
+    max-width: calc(100% - 130px);
+  }
+
+  .chat-box .outgoing .details p {
+    background-color: rgb(0, 132, 255);
+    -webkit-backdrop-filter: blur(5px);
+    backdrop-filter: blur(5px);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+    color: white;
+    border-radius: 18px 18px 0 18px;
+    font-size: 1rem;
+  }
+
+  /* user incoming */
+
+  .chat-box .incoming {
+    display: flex;
+    align-items: flex-end;
+  }
+
+  .chat-box .incoming img {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+
+  .chat-box .incoming .details {
+    margin-left: 10px;
+    margin-right: auto;
+    max-width: calc(100% - 130px);
+  }
+
+  .chat-box .incoming .details p {
+    background-color: transparent;
+    -webkit-backdrop-filter: blur(5px);
+    backdrop-filter: blur(5px);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    color: white;
+    border-radius: 18px 18px 18px 0;
+    font-size: 1rem;
+  }
+
+  /*------------------------ Section nav footer ------------------------*/
+  .nav-footer {
+    left: 0%;
+    bottom: 1%;
+    width: 100%;
+  }
+
+  .nav-footer .search {
+    padding: 2%;
+  }
+
+  .search .search-box {
+    width: 90%;
+  }
+}

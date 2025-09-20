@@ -24,7 +24,7 @@ body {
     #1b253b;
   animation-name: main;
   animation-iteration-count: infinite;
-  animation-duration: 4s;
+  animation-duration: 10s;
   transition-timing-function: ease-in;
 }
 
