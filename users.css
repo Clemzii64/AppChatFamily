@@ -152,20 +152,20 @@ header .parametre .logout {
   box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
   border: 1px solid rgba(255, 255, 255, 0.3);
   border-radius: 3rem;
-  padding: 20px 20px 20px 20px;
+  padding: 20px 20px 50px 20px;
   margin-top: 30px;
   width: 400px;
   height: 700px;
-  overflow-y: auto;
-}
-
-.list-users::-webkit-scrollbar {
-  width: 0;
 }
 
 .list-users .users-list {
   width: 100%;
   height: 100%;
+  overflow-y: auto;
+}
+
+.users-list::-webkit-scrollbar {
+  width: 0;
 }
 
 .list-users .users-list a {
@@ -365,20 +365,16 @@ header .parametre .logout {
   /*------------------------ Section list des conversations ------------------------*/
   .list-users {
     border-radius: 0;
-    padding: 80px 10px 60px 10px;
+    padding: 0px 10px 65px 10px;
     margin-top: 0;
     width: 100%;
     height: 100svh;
-    overflow-y: auto;
-  }
-
-  .list-users::-webkit-scrollbar {
-    width: 0;
   }
 
   .list-users .users-list {
     width: 100%;
     height: 100%;
+    padding: 90px 0px 0px 0px;
   }
 
   .list-users .users-list a {
