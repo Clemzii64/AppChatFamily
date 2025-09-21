@@ -256,7 +256,7 @@ header .visio .face-visio:hover {
   font-size: 1rem;
 }
 
-/*------------------------ Section nav footer ------------------------*/
+/*------------------------ Section nav envoi message footer ------------------------*/
 .nav-footer {
   position: fixed;
   left: 2%;
@@ -265,12 +265,12 @@ header .visio .face-visio:hover {
   z-index: 1;
 }
 
-.nav-footer .search {
+.nav-footer .box-message {
   display: flex;
   gap: 10px;
 }
 
-.search .search-box {
+.box-message .typing-area {
   width: 90%;
   height: 40px;
   border-radius: 5rem;
@@ -284,7 +284,7 @@ header .visio .face-visio:hover {
   align-items: center;
 }
 
-.search .search-box .btn-envoie {
+.box-message .typing-area .btn-envoie {
   width: 60px;
   height: 36px;
   margin-right: 1.9px;
@@ -294,17 +294,17 @@ header .visio .face-visio:hover {
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 1rem;
+  font-size: 1.3rem;
   border: none;
   cursor: pointer;
   transition: all 0.5s;
 }
 
-.search .search-box .btn-envoie:hover {
+.box-message .typing-area .btn-envoie:hover {
   width: 65px;
 }
 
-.search-box input {
+.typing-area input {
   width: 100%;
   height: 40px;
   background-color: transparent;
@@ -313,12 +313,12 @@ header .visio .face-visio:hover {
   font-size: 1rem;
 }
 
-.search .search-box input::placeholder {
+.box-message .typing-area input::placeholder {
   color: rgb(126, 126, 126);
   font-weight: 400;
 }
 
-.search-box .micro {
+.typing-area .micro {
   padding: 10px;
   font-size: 1.2rem;
   color: rgb(126, 126, 126);
@@ -326,11 +326,11 @@ header .visio .face-visio:hover {
   transition: 0.3s;
 }
 
-.search-box .micro:hover {
+.typing-area .micro:hover {
   color: rgb(0, 132, 255);
 }
 
-.search .nav-plus {
+.box-message .nav-plus {
   width: 40px;
   height: 40px;
   border-radius: 5rem;
@@ -349,7 +349,7 @@ header .visio .face-visio:hover {
   color: black;
 }
 
-.search .nav-plus:hover {
+.box-message .nav-plus:hover {
   width: 45px;
 }
 
@@ -462,11 +462,11 @@ header .visio .face-visio:hover {
     width: 100%;
   }
 
-  .nav-footer .search {
+  .nav-footer .box-message {
     padding: 2%;
   }
 
-  .search .search-box {
+  .box-message .typing-area {
     width: 90%;
   }
 }

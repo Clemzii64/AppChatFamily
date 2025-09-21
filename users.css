@@ -152,7 +152,7 @@ header .parametre .logout {
   box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
   border: 1px solid rgba(255, 255, 255, 0.3);
   border-radius: 3rem;
-  padding: 20px;
+  padding: 20px 20px 20px 20px;
   margin-top: 30px;
   width: 400px;
   height: 700px;
@@ -311,8 +311,8 @@ header .parametre .logout {
 @media (max-width: 678px) {
   main {
     width: 100%;
-    height: auto;
-    padding: 2%;
+    height: 100svh;
+    padding: 0%;
   }
 
   /*------------------------ Section nav profil ------------------------*/
@@ -364,15 +364,63 @@ header .parametre .logout {
 
   /*------------------------ Section list des conversations ------------------------*/
   .list-users {
-    margin-top: 86px;
+    border-radius: 0;
+    padding: 80px 10px 60px 10px;
+    margin-top: 0;
     width: 100%;
-    height: auto;
+    height: 100svh;
     overflow-y: auto;
+  }
+
+  .list-users::-webkit-scrollbar {
+    width: 0;
   }
 
   .list-users .users-list {
     width: 100%;
-    height: auto;
+    height: 100%;
+  }
+
+  .list-users .users-list a {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 15px 20px 0;
+    gap: 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.692);
+  }
+
+  .list-users .users-list a .content {
+    display: flex;
+    gap: 15px;
+  }
+
+  .list-users .users-list a .content img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+
+  .list-users .users-list a .content .details span {
+    font-size: 1.1rem;
+    color: white;
+  }
+
+  .list-users .users-list a .content .details p {
+    font-size: 0.8rem;
+    color: white;
+  }
+
+  .status-dot i {
+    font-size: 14px;
+    color: #00ff40;
+  }
+
+  /* Nous utiliserons ce nom de classe offline en PHP pour afficher l'état hors ligne */
+  .status-dot i.offline {
+    color: #ccc;
   }
 
   /*------------------------ Section nav footer ------------------------*/
