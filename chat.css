@@ -79,7 +79,7 @@ main {
 
 .nav-user header .btn-nav {
   display: flex;
-  gap: 20px;
+  gap: 10px;
 }
 
 header .retour .back-icon {
@@ -110,7 +110,7 @@ header .visio .face-visio {
   align-items: center;
   justify-content: center;
   font-size: 1.5rem;
-  color: black;
+  color: rgb(112, 112, 112);
   transition: all 0.5s;
   cursor: pointer;
 }
@@ -123,12 +123,12 @@ header .visio .face-visio:hover {
 .nav-user header .content {
   display: flex;
   align-items: center;
-  gap: 15px;
+  gap: 10px;
 }
 
 .nav-user header .content .border-img {
-  width: 50px;
-  height: 50px;
+  width: 60px;
+  height: 60px;
   padding: 2px;
   border-radius: 50%;
   background: #00ff40;
@@ -165,6 +165,7 @@ header .visio .face-visio:hover {
   background-color: white;
   border-radius: 5rem;
   font-size: 1rem;
+  font-weight: 500;
   color: rgb(0, 0, 0);
 }
 
@@ -521,7 +522,7 @@ header .visio .face-visio:hover {
     box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
     border: 1px solid rgba(255, 255, 255, 0.3);
     border-radius: 0;
-    padding: 100px 10px 60px 10px;
+    padding: 80px 10px 50px 10px;
     margin-top: 0;
     width: 100%;
     height: 100svh;
