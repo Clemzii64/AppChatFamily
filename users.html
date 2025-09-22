@@ -200,26 +200,24 @@
             </a>
           </div>
         </section>
-
-        <!-------------------- Section nav footer -------------------->
-        <section class="nav-footer">
-          <div class="search">
-            <div class="search-box">
-              <button class="btn-loop" title="Rechercher">
-                <i class="bxr bx-search-big"></i>
-              </button>
-              <input type="text" placeholder="Recherche..." />
-              <i class="bxr bx-microphone micro"></i>
-            </div>
-
-            <button class="nav-plus" title="Rechercher">
-              <i class="bxr bx-plus"></i>
-            </button>
-          </div>
-        </section>
       </container>
     </main>
+    <!-------------------- Section nav footer -------------------->
+    <section class="nav-footer">
+      <div class="search">
+        <div class="search-box">
+          <button class="btn-loop" title="Rechercher">
+            <i class="bxr bx-search-big"></i>
+          </button>
+          <input type="text" placeholder="Recherche..." />
+          <i class="bxr bx-microphone micro"></i>
+        </div>
 
+        <button class="nav-plus nav-trigger" title="Plus d'options ">
+          <i class="bxr bx-plus" onclick="btnPlus(this)"></i>
+        </button>
+      </div>
+    </section>
     <!-------------------- Fenêtre Parametre utilisateur -------------------->
     <div class="parametre-container">
       <div class="box-parametre">
@@ -245,7 +243,7 @@
 
         <!----- box 1 ----->
         <div class="box-1">
-          <!-- Compte-->
+          <!-- Compte -->
           <a href="#">
             <div class="icon-para">
               <i class="bxr bx-user"></i>
@@ -254,7 +252,7 @@
             <i class="bxr bx-chevron-right"></i>
           </a>
           <hr />
-          <!-- Appareils connectés-->
+          <!-- Appareils connectés -->
           <a href="#">
             <div class="icon-para">
               <i class="bxr bx-desktop"></i>
@@ -272,7 +270,7 @@
             <i class="bxr bx-chevron-right"></i>
           </a>
           <hr />
-          <!-- Confidentialité-->
+          <!-- Confidentialité -->
           <a href="#">
             <div class="icon-para">
               <i class="bxr bx-lock-keyhole-open"></i>
@@ -284,7 +282,7 @@
 
         <!-- box 2 -->
         <div class="box-2">
-          <!-- Discussions-->
+          <!-- Discussions -->
           <a href="#">
             <div class="icon-para">
               <i class="bxr bx-message-circle-detail"></i>
@@ -293,7 +291,7 @@
             <i class="bxr bx-chevron-right"></i>
           </a>
           <hr />
-          <!-- Notifications-->
+          <!-- Notifications -->
           <a href="#">
             <div class="icon-para">
               <i class="bxr bx-message-circle-notification"></i>
@@ -302,11 +300,20 @@
             <i class="bxr bx-chevron-right"></i>
           </a>
           <hr />
-          <!-- Aide et commentaires-->
+          <!-- Aide et commentaires -->
           <a href="#">
             <div class="icon-para">
               <i class="bxr bx-help-circle"></i>
               <h2>Aide et commentaires</h2>
+            </div>
+            <i class="bxr bx-chevron-right"></i>
+          </a>
+          <hr />
+          <!-- Jeux -->
+          <a href="#">
+            <div class="icon-para">
+              <i class="bxr bx-joystick"></i>
+              <h2>Mes jeux</h2>
             </div>
             <i class="bxr bx-chevron-right"></i>
           </a>
@@ -334,7 +341,38 @@
       </div>
     </div>
 
+    <!-------------------- Fenêtre plus nav utilisateur -------------------->
+    <div class="nav-container">
+      <div class="box-nav">
+        <a class="select-nav" href="#"
+          >Nouvelle discussion
+          <i class="bxr bx-message-circle-plus"></i>
+        </a>
+
+        <a class="select-nav" href="#"
+          >Appel vocal
+          <i class="bxr bx-phone"></i>
+        </a>
+
+        <a class="select-nav" href="#"
+          >Appel vidéo
+          <i class="bxr bx-webcam"></i>
+        </a>
+
+        <a class="select-nav" href="#"
+          >Groupes
+          <i class="bxr bx-community"></i>
+        </a>
+
+        <a class="select-nav" href="#"
+          >Jeux
+          <i class="bxr bx-joystick"></i>
+        </a>
+      </div>
+    </div>
+
     <!-------------------- Javascript -------------------->
     <script src="/javascript/parametre.js"></script>
+    <script src="/javascript/nav-users.js"></script>
   </body>
 </html>
