@@ -71,7 +71,6 @@ main {
 .nav-user header {
   display: flex;
   flex-direction: row;
-  align-items: center;
   justify-content: space-between;
   min-width: 400px;
   width: auto;
@@ -80,12 +79,7 @@ main {
 
 .nav-user header .btn-nav {
   display: flex;
-  align-items: center;
   gap: 20px;
-}
-
-header .retour {
-  padding-left: 15px;
 }
 
 header .retour .back-icon {
@@ -129,19 +123,12 @@ header .visio .face-visio:hover {
 .nav-user header .content {
   display: flex;
   align-items: center;
-  gap: 10px;
-  padding: 5px;
-  border-radius: 2.5rem;
-  background-color: white;
-  -webkit-backdrop-filter: blur(5px);
-  backdrop-filter: blur(5px);
-  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
-  border: 1px solid rgba(255, 255, 255, 0.3);
+  gap: 15px;
 }
 
 .nav-user header .content .border-img {
-  width: 60px;
-  height: 60px;
+  width: 50px;
+  height: 50px;
   padding: 2px;
   border-radius: 50%;
   background: #00ff40;
@@ -163,17 +150,33 @@ header .visio .face-visio:hover {
 }
 
 .nav-user header .content .details {
-  padding-left: 10px;
+  width: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 5px;
 }
 
 .nav-user header .content .details span {
-  font-size: 1.2rem;
-  text-align: end;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1px 10px;
+  background-color: white;
+  border-radius: 5rem;
+  font-size: 1rem;
+  color: rgb(0, 0, 0);
 }
 
 .nav-user header .content .details p {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1px 10px;
+  background-color: white;
+  border-radius: 5rem;
   font-size: 0.8rem;
-  text-align: end;
+  color: rgb(0, 0, 0);
 }
 
 /*------------------------ Section chat des conversations ------------------------*/
@@ -185,9 +188,9 @@ header .visio .face-visio:hover {
   border: 1px solid rgba(255, 255, 255, 0.3);
   border-radius: 3rem;
   padding: 20px 20px 20px 20px;
-  margin-top: 30px;
+  margin-top: 10px;
   width: 400px;
-  height: 700px;
+  height: 730px;
   overflow-y: auto;
 }
 
@@ -330,13 +333,11 @@ header .visio .face-visio:hover {
   color: rgb(0, 132, 255);
 }
 
-.box-message .nav-plus {
+.box-message .navchat-plus {
   width: 40px;
   height: 40px;
   border-radius: 5rem;
   background-color: white;
-  -webkit-backdrop-filter: blur(5px);
-  backdrop-filter: blur(5px);
   box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
   border: 1px solid rgba(255, 255, 255, 0.3);
   display: flex;
@@ -346,11 +347,148 @@ header .visio .face-visio:hover {
   border: none;
   cursor: pointer;
   transition: all 0.5s;
+  color: rgb(112, 112, 112);
+  z-index: 10;
+}
+
+.box-message .navchat-plus:hover {
+  width: 45px;
   color: black;
 }
 
-.box-message .nav-plus:hover {
-  width: 45px;
+/*------------------------ Fenêtre plus nav chat utilisateur ------------------------*/
+.navchat-container {
+  visibility: hidden;
+  position: fixed;
+  top: 0;
+  left: 2%;
+  width: 400px;
+  height: 90%;
+  z-index: 2;
+  transition: visibility 0.4s;
+}
+
+.navchat-container.active3 {
+  visibility: visible;
+}
+
+.box-navchat {
+  opacity: 0;
+  position: absolute;
+  bottom: 2%;
+  left: 2%;
+  width: 150px;
+  height: auto;
+  padding: 20px;
+  background-color: rgba(0, 0, 0, 0.1);
+  -webkit-backdrop-filter: blur(7px);
+  backdrop-filter: blur(7px);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 2.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 15px;
+  transition: opacity 0.4s ease-out;
+  -webkit-animation: scale-out-bottom 0.5s cubic-bezier(0.55, 0.085, 0.68, 0.53)
+    both;
+  animation: scale-out-bottom 0.5s cubic-bezier(0.55, 0.085, 0.68, 0.53) both;
+}
+
+@-webkit-keyframes scale-out-bottom {
+  0% {
+    -webkit-transform: scale(1);
+    transform: scale(1);
+    -webkit-transform-origin: 50% 100%;
+    transform-origin: 50% 100%;
+    opacity: 1;
+  }
+  100% {
+    -webkit-transform: scale(0);
+    transform: scale(0);
+    -webkit-transform-origin: 50% 100%;
+    transform-origin: 50% 100%;
+    opacity: 1;
+  }
+}
+@keyframes scale-out-bottom {
+  0% {
+    -webkit-transform: scale(1);
+    transform: scale(1);
+    -webkit-transform-origin: 50% 100%;
+    transform-origin: 50% 100%;
+    opacity: 1;
+  }
+  100% {
+    -webkit-transform: scale(0);
+    transform: scale(0);
+    -webkit-transform-origin: 50% 100%;
+    transform-origin: 50% 100%;
+    opacity: 1;
+  }
+}
+
+.navchat-container.active3 .box-navchat {
+  opacity: 1;
+  transition: opacity 0.4s 0.2s ease-out;
+  -webkit-animation: scale-in-bottom 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94)
+    both;
+  animation: scale-in-bottom 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94) both;
+}
+
+@-webkit-keyframes scale-in-bottom {
+  0% {
+    -webkit-transform: scale(0);
+    transform: scale(0);
+    -webkit-transform-origin: 50% 100%;
+    transform-origin: 50% 100%;
+    opacity: 1;
+  }
+  100% {
+    -webkit-transform: scale(1);
+    transform: scale(1);
+    -webkit-transform-origin: 50% 100%;
+    transform-origin: 50% 100%;
+    opacity: 1;
+  }
+}
+@keyframes scale-in-bottom {
+  0% {
+    -webkit-transform: scale(0);
+    transform: scale(0);
+    -webkit-transform-origin: 50% 100%;
+    transform-origin: 50% 100%;
+    opacity: 1;
+  }
+  100% {
+    -webkit-transform: scale(1);
+    transform: scale(1);
+    -webkit-transform-origin: 50% 100%;
+    transform-origin: 50% 100%;
+    opacity: 1;
+  }
+}
+
+.select-navchat {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  padding: 10px 10px;
+  background-color: white;
+  border-radius: 5rem;
+  font-size: 1rem;
+  color: rgb(0, 0, 0);
+}
+
+.select-navchat i {
+  border-radius: 5rem;
+  font-size: 1.6rem;
+}
+
+.select-navchat:hover {
+  transform: scale(1.05);
 }
 
 /*------------------------ RESPONSIVE ( Iphone SE ) ---------------------*/
@@ -468,5 +606,17 @@ header .visio .face-visio:hover {
 
   .box-message .typing-area {
     width: 90%;
+  }
+
+  /*------------------------ Fenêtre plus nav chat utilisateur ------------------------*/
+  .navchat-container {
+    top: 0;
+    left: 0%;
+    width: 100%;
+  }
+
+  .box-navchat {
+    bottom: 0%;
+    left: 2%;
   }
 }

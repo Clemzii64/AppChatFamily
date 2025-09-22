@@ -159,34 +159,60 @@ main {
   width: 0;
 }
 
-.list-users .users-list a {
+/* Archivées */
+.users-list .box-archive {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px;
+  width: 100%;
+  color: rgb(255, 255, 255);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.8);
+}
+
+.users-list .box-archive:hover {
+  color: white;
+  border-bottom: 1px solid white;
+}
+
+.users-list .box-archive i {
+  font-size: 1.5rem;
+}
+
+.users-list .box-archive h2 {
+  font-size: 1rem;
+}
+
+/* List des utilisateurs */
+
+.list-users .users-list .user-box {
   width: 100%;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 20px 15px 20px 0;
+  padding: 10px 15px 10px 0;
   gap: 20px;
   border-bottom: 1px solid rgba(255, 255, 255, 0.692);
 }
 
-.list-users .users-list a .content {
+.list-users .users-list .content {
   display: flex;
   gap: 15px;
 }
 
-.list-users .users-list a .content img {
+.list-users .users-list .content img {
   width: 50px;
   height: 50px;
   border-radius: 50%;
   object-fit: cover;
 }
 
-.list-users .users-list a .content .details span {
+.list-users .users-list .content .details span {
   font-size: 1.1rem;
   color: white;
 }
 
-.list-users .users-list a .content .details p {
+.list-users .users-list .content .details p {
   font-size: 0.8rem;
   color: white;
 }
@@ -746,6 +772,10 @@ main {
     gap: 5px;
   }
 
+  .nav-user header .content {
+    margin-left: 0px;
+  }
+
   /*------------------------ Section list des conversations ------------------------*/
   .list-users {
     border-radius: 0;
@@ -758,49 +788,19 @@ main {
   .list-users .users-list {
     width: 100%;
     height: 100%;
-    padding: 70px 0px 0px 0px;
+    padding: 80px 0px 0px 0px;
   }
 
-  .list-users .users-list a {
+  /* List des utilisateurs */
+
+  .list-users .users-list .user-box {
     width: 100%;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 20px 15px 20px 0;
+    padding: 10px 15px 10px 0;
     gap: 20px;
     border-bottom: 1px solid rgba(255, 255, 255, 0.692);
-  }
-
-  .list-users .users-list a .content {
-    display: flex;
-    gap: 15px;
-  }
-
-  .list-users .users-list a .content img {
-    width: 50px;
-    height: 50px;
-    border-radius: 50%;
-    object-fit: cover;
-  }
-
-  .list-users .users-list a .content .details span {
-    font-size: 1.1rem;
-    color: white;
-  }
-
-  .list-users .users-list a .content .details p {
-    font-size: 0.8rem;
-    color: white;
-  }
-
-  .status-dot i {
-    font-size: 14px;
-    color: #00ff40;
-  }
-
-  /* Nous utiliserons ce nom de classe offline en PHP pour afficher l'état hors ligne */
-  .status-dot i.offline {
-    color: #ccc;
   }
 
   /*------------------------ Section nav footer ------------------------*/

@@ -121,8 +121,11 @@
         <!-------------------- Section nav envoi message footer -------------------->
         <section class="nav-footer">
           <div class="box-message">
-            <button class="nav-plus" title="Rechercher">
-              <i class="bxr bx-plus"></i>
+            <button
+              class="navchat-plus navchat-trigger"
+              title="Plus d'options "
+            >
+              <i class="bxr bx-plus" onclick="btnPlus(this)"></i>
             </button>
 
             <form action="#" class="typing-area">
@@ -137,5 +140,32 @@
         </section>
       </container>
     </main>
+    <!-------------------- Fenêtre plus nav chat utilisateur -------------------->
+    <div class="navchat-container">
+      <div class="box-navchat">
+        <a class="select-navchat" href="#">
+          <i class="bx bxs-camera-alt" style="color: #383838"></i>
+        </a>
+
+        <a class="select-navchat" href="#">
+          <i class="bx bxs-images" style="color: #0c8eff"></i>
+        </a>
+
+        <a class="select-navchat" href="#">
+          <i class="bx bxs-file-detail" style="color: #ebcc95"></i>
+        </a>
+
+        <a class="select-navchat" href="#">
+          <i class="bx bx-calendar-alt" style="color: #e81b1b"></i>
+        </a>
+
+        <a class="select-navchat" href="#">
+          <i class="bx bx-contact-book" style="color: #646464"></i>
+        </a>
+      </div>
+    </div>
+
+    <!-------------------- Javascript -------------------->
+    <script src="/javascript/nav-chat.js"></script>
   </body>
 </html>
