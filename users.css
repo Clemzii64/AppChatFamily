@@ -317,11 +317,11 @@ main {
   border-radius: 50%;
   border: none;
   cursor: pointer;
-  transition: all 0.5s;
+  transition: all 0.2s ease;
 }
 
-.search .search-box .btn-loop:hover {
-  transform: scale(1.05);
+.search .search-box .btn-loop.active i::before {
+  font-size: 1.5rem;
 }
 
 .search-box input {
