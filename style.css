@@ -302,7 +302,7 @@ main {
   box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
   border-radius: 10px;
   text-align: center;
-  /*display: none;*/
+  display: none;
 }
 
 .form form .name-details {
@@ -317,12 +317,6 @@ main {
   margin-bottom: 20px;
 }
 
-.form form .field label {
-  margin-bottom: 2px;
-  font-size: 0.9rem;
-  color: white;
-}
-
 .form form .field input {
   outline: none;
 }
@@ -332,7 +326,7 @@ main {
   top: 0;
   right: 15px;
   font-size: 0.7rem;
-  color: white;
+  color: rgba(255, 255, 255, 0.7);
   height: 40px;
   display: flex;
   align-items: center;
@@ -365,8 +359,29 @@ main {
 }
 
 /* Sélectionner une photo de profil */
-.form form .image input {
-  font-size: 1rem;
+.form form .image label {
+  cursor: pointer;
+  z-index: 10;
+}
+
+.form form .image input[type="file"] {
+  display: none;
+}
+
+.form form .image label i {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.05);
+  -webkit-backdrop-filter: blur(5px);
+  backdrop-filter: blur(5px);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  font-size: 1.4rem;
+  color: white;
 }
 
 /* Bouton inscription */
@@ -435,8 +450,9 @@ main {
 
   /*------------------------ Corps de page ------------------------*/
   main {
+    min-height: 100svh;
     width: 100%;
-    height: 100svh;
+    height: 100%;
     padding: 2%;
   }
 
